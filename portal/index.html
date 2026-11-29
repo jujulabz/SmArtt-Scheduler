@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Academic Portal</title>
+ <meta name="description" content="Mock academic portal for student portal">
+ <meta name="author" content="Melissa Palmer">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="banner">Mock Academic Portal</div>
+    <header class="topbar">
+        <div class="logo">Student Hub <span>| Mock Academic Portal</span></div>
+        <div class ="switcher"></div>
+        <label for="student-select">Viewing as</label>
+        <select id="Student-select"></select>
+        </header>
+    </div>
+ <main>
+    <!--Left Column: profile-->
+    <section class="card">
+        <h2>Student Profile</h2>
+        <div class="avatar" id="avatar"></div>
+        <p class="student-name" id="student-name"></p>
+        <p class="student-id" id="student-id"></p>
+        <dl class="fields">
+            <dt>Program</dt><dd id="program"></dd>
+            <dt>Status</dt><dd id="status"></dd>
+            <dt>Load</dt><dd id="load"></dd>
+            <dt>Advisor</dt><dd id="advisor"></dd>
+        </dl>
+        <div class="holds" id="holds"></div>
+        </section>
+
+    <!--Right Column-->
+    <div class="stack">
+        <section class="card">
+            <h2>Registration</h2>
+            <div class="Registration">
+            </div>
+            <p><strong id="next-term"></strong></p>
+            <p class="reg-status">Not registered yet</p>
+    </div>
+    <!--SmArtt extension button-->
+    <div id="smartt-mount"></div>
+    </div>
+    </section>
+
+</section class="card">
+<h2>Academic History</h2>
+<div id="History"></div>
+</section>
+</div>
+ </main>
+
+<!--Data adapter-->
+<script type="apllication/json" id="smartt-student-data">{}</script>
+
+<script src="students.js"></script>
+<script src="portal.js"></script>
+</body>
+</html>
