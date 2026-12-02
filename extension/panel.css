@@ -1,0 +1,53 @@
+.smartt-btn { font: 600 14px/1 system-ui, sans-serif; border: none; border-radius: 8px; padding: 11px 16px; cursor: pointer; }
+.smartt-btn--launch { background: #6b3fa0; color: #fff; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 2px 6px rgba(60, 20, 100, .25); }
+.smartt-btn--launch:hover { background: #57318a; }
+.smartt-btn--floating { position: fixed; right: 20px; bottom: 20px; z-index: 2147483646; }
+.smartt-btn--primary { background: #6b3fa0; color: #fff; width: 100%; }
+.smartt-btn[disabled] { opacity: .5; cursor: not-allowed; }
+
+.smartt-panel {
+  position: fixed; top: 0; right: 0; height: 100%; width: 400px; max-width: 100vw;
+  background: #fff; color: #1c2430; box-shadow: -6px 0 24px rgba(0, 0, 0, .18);
+  transform: translateX(105%); transition: transform .25s ease, visibility 0s linear .25s; z-index: 2147483647;
+  display: flex; flex-direction: column; font: 14px/1.45 system-ui, sans-serif;
+  visibility: hidden; /* keeps the closed panel out of tab order and screen readers */
+}
+/* Host pages may not set border-box; without it the 400px panel overflows. */
+.smartt-panel, .smartt-panel *, .smartt-btn { box-sizing: border-box; }
+.smartt-panel--open { transform: translateX(0); visibility: visible; transition: transform .25s ease; }
+.smartt-panel__header { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: #6b3fa0; color: #fff; }
+.smartt-panel__title { font-weight: 700; font-size: 16px; }
+.smartt-close { background: none; border: none; color: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+.smartt-panel__body { padding: 16px 18px 24px; overflow-y: auto; flex: 1; }
+
+.smartt-summary { margin-bottom: 14px; }
+.smartt-summary__name { font-size: 18px; font-weight: 700; }
+.smartt-summary__meta { color: #5b6675; font-size: 13px; margin-bottom: 8px; }
+.smartt-badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+.smartt-badge--good { background: #e3f4ea; color: #1f7a4d; }
+.smartt-badge--warn { background: #fff1d6; color: #8a5200; }
+.smartt-badge--bad  { background: #fdecea; color: #b3261e; }
+.smartt-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 0; }
+.smartt-stats div { background: #f4f6f9; border-radius: 8px; padding: 8px 10px; }
+.smartt-stats dt { font-size: 11px; color: #5b6675; text-transform: uppercase; }
+.smartt-stats dd { margin: 2px 0 0; font-size: 16px; font-weight: 700; }
+
+.smartt-flags { display: grid; gap: 8px; margin-bottom: 14px; }
+.smartt-flag { border-radius: 8px; padding: 9px 11px; font-size: 13px; }
+/* engine.js emits flag levels "warn" and "error" */
+.smartt-flag--warn  { background: #fff1d6; color: #6b4000; }
+.smartt-flag--error { background: #fdecea; color: #8c1d17; }
+
+.smartt-h3 { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; margin: 16px 0 8px; }
+.smartt-credits { font-size: 12px; color: #5b6675; font-weight: 600; }
+.smartt-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.smartt-course { border: 1px solid #dfe4ea; border-left: 4px solid #6b3fa0; border-radius: 8px; padding: 8px 10px; }
+.smartt-course--muted   { border-left-color: #a86400; }
+.smartt-course--blocked { border-left-color: #9aa3ae; background: #fafbfc; }
+.smartt-course__top { display: flex; justify-content: space-between; }
+.smartt-course__code { font-weight: 700; }
+.smartt-course__credits { color: #5b6675; font-size: 12px; }
+.smartt-course__title { font-size: 13px; }
+.smartt-course__reason { font-size: 12px; color: #5b6675; margin-top: 2px; }
+.smartt-footer { margin-top: 18px; }
+.smartt-note { font-size: 13px; color: #5b6675; margin: 0 0 10px; }
